@@ -1,0 +1,224 @@
+{
+  "phases": [
+    {
+      "title": "Phase 1: The Core Fundamentals",
+      "days": "1-3",
+      "goal": "Understand how LangChain talks to Large Language Models (LLMs).",
+      "items": [
+        {
+          "day": 1,
+          "title": "Setup, Models, and Prompts",
+          "activity": "Read the LangChain Quickstart in the official docs.",
+          "focus": "Learn how to initialize an LLM, and understand Prompt Templates. Don't just send raw text to an AI; learn how to format it programmatically with variables.",
+          "resources": [
+            {
+              "title": "LangChain Quickstart",
+              "url": "https://python.langchain.com/docs/get_started/quickstart/"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Output Parsers",
+          "activity": "Watch the \"Models, Prompts and parsers\" video from the DeepLearning.AI LangChain course.",
+          "focus": "LLMs output plain text. Learn how to force the LLM to output structured data (like JSON or Python dictionaries) so your application's code can actually use the response.",
+          "resources": [
+            {
+              "title": "DeepLearning.AI: LangChain for LLM Apps",
+              "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/"
+            },
+            {
+              "title": "LangChain Output Parsers",
+              "url": "https://python.langchain.com/docs/modules/model_io/output_parsers/"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Memory and Chains",
+          "activity": "Watch the \"Memory\" and \"Chains\" videos from DeepLearning.AI.",
+          "focus": "LLMs are stateless—they forget the previous prompt. Learn how to use ConversationBufferMemory to keep chat history, and learn how to link multiple prompts together using chains.",
+          "resources": [
+            {
+              "title": "DeepLearning.AI: Memory & Chains",
+              "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/"
+            },
+            {
+              "title": "LangChain Memory Concepts",
+              "url": "https://python.langchain.com/docs/modules/memory/"
+            },
+            {
+              "title": "LangChain Expression Language (LCEL)",
+              "url": "https://python.langchain.com/docs/expression_language/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Phase 2: Retrieval-Augmented Generation (RAG)",
+      "days": "4-7",
+      "goal": "Teach the AI to read your specific documents.",
+      "items": [
+        {
+          "day": 4,
+          "title": "Document Loaders and Text Splitters",
+          "activity": "Read the LangChain docs on \"Retrieval\".",
+          "focus": "Learn how to load a PDF, text file, or webpage. Since LLMs have strict context limits, learn how to \"chunk\" or split those documents into smaller, readable pieces.",
+          "resources": [
+            {
+              "title": "LangChain Retrieval overview",
+              "url": "https://python.langchain.com/docs/modules/data_connection/"
+            },
+            {
+              "title": "Document Loaders",
+              "url": "https://python.langchain.com/docs/modules/data_connection/document_loaders/"
+            },
+            {
+              "title": "Text Splitters",
+              "url": "https://python.langchain.com/docs/modules/data_connection/document_transformers/"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Embeddings and Vector Stores",
+          "activity": "Set up a free local vector database like Chroma or FAISS.",
+          "focus": "This is the heart of RAG. Learn how text is converted into numbers (embeddings) and stored in a database so the AI can search through it mathematically.",
+          "resources": [
+            {
+              "title": "Text Embedding Models",
+              "url": "https://python.langchain.com/docs/modules/data_connection/text_embedding/"
+            },
+            {
+              "title": "Vector Stores Concepts",
+              "url": "https://python.langchain.com/docs/modules/data_connection/vectorstores/"
+            },
+            {
+              "title": "FAISS Integration",
+              "url": "https://python.langchain.com/docs/integrations/vectorstores/faiss"
+            },
+            {
+              "title": "Chroma Integration",
+              "url": "https://python.langchain.com/docs/integrations/vectorstores/chroma"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Retrievers",
+          "activity": "Build a basic retrieval script.",
+          "focus": "Connect your vector store to LangChain. Write code that takes a user question, searches your database for the most relevant document chunks, and pulls them up.",
+          "resources": [
+            {
+              "title": "Retrievers Interface",
+              "url": "https://python.langchain.com/docs/modules/data_connection/retrievers/"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "title": "The RAG Chain",
+          "activity": "Combine Days 4-6.",
+          "focus": "Build the final QA (Question Answering) chain. Pass the retrieved documents and the user's question to the LLM so it can answer based strictly on your files.",
+          "resources": [
+            {
+              "title": "RAG Tutorial (Q&A)",
+              "url": "https://python.langchain.com/docs/use_cases/question_answering/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Phase 3: Agents and Tools",
+      "days": "8-10",
+      "goal": "Give the AI the ability to take actions (search the web, run math).",
+      "items": [
+        {
+          "day": 8,
+          "title": "Introduction to Tools",
+          "activity": "Read the LangChain docs on \"Tools\".",
+          "focus": "Tools are functions the LLM can call. Experiment with built-in tools like the Wikipedia search tool or a simple calculator tool.",
+          "resources": [
+            {
+              "title": "LangChain Tools",
+              "url": "https://python.langchain.com/docs/modules/agents/tools/"
+            },
+            {
+              "title": "Wikipedia Tool",
+              "url": "https://python.langchain.com/docs/integrations/tools/wikipedia"
+            }
+          ]
+        },
+        {
+          "day": 9,
+          "title": "Building an Agent",
+          "activity": "Watch the \"Agents\" video from DeepLearning.AI.",
+          "focus": "An agent is an LLM that decides which tools to use to solve a problem. Build a simple agent that can decide whether to answer a question directly or use a search tool.",
+          "resources": [
+            {
+              "title": "DeepLearning.AI: Agents",
+              "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/"
+            },
+            {
+              "title": "Agents overview",
+              "url": "https://python.langchain.com/docs/modules/agents/"
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "title": "Introduction to LangGraph",
+          "activity": "Read the \"LangGraph Quickstart\" in the documentation.",
+          "focus": "LangChain is transitioning heavily to LangGraph for building reliable agents. Spend an hour understanding how it uses \"nodes\" and \"edges\" to map out complex agent workflows.",
+          "resources": [
+            {
+              "title": "LangGraph Hub Overview",
+              "url": "https://python.langchain.com/docs/langgraph/"
+            },
+            {
+              "title": "LangGraph Quickstart",
+              "url": "https://langchain-ai.github.io/langgraph/tutorials/introduction/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Phase 4: Putting It All Together",
+      "days": "11-12",
+      "goal": "Build a working prototype.",
+      "items": [
+        {
+          "day": 11,
+          "title": "Build a RAG-Powered Agent",
+          "activity": "Combine your RAG knowledge (Phase 2) with your Agent knowledge (Phase 3).",
+          "focus": "Create an agent that uses your local document vector store as one of its available \"Tools.\"",
+          "resources": [
+            {
+              "title": "Conversational RAG Agent",
+              "url": "https://python.langchain.com/docs/use_cases/question_answering/conversational_retrieval_agents"
+            }
+          ]
+        },
+        {
+          "day": 12,
+          "title": "Debugging with LangSmith",
+          "activity": "Sign up for the free tier of LangSmith.",
+          "focus": "Connect your code to LangSmith to see exactly what is happening under the hood—what prompts are being sent, how long they take, and where the agent gets confused.",
+          "resources": [
+            {
+              "title": "LangSmith Documentation",
+              "url": "https://docs.smith.langchain.com/"
+            },
+            {
+              "title": "Sign up for LangSmith",
+              "url": "https://smith.langchain.com/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
